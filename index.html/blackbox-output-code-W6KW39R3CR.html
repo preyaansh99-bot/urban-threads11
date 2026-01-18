@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanWear - Modern Clothing</title>
+    <!-- Google Font: Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="logo">UrbanWear</div>
+        <nav class="nav-menu">
+            <a href="#hero">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <button id="cart-btn">Cart (<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Elevate Your Style</h1>
+            <p>Discover premium urban fashion for the modern individual.</p>
+            <a href="#shop" class="cta-btn">Explore Collection</a>
+        </div>
+        <div class="hero-images">
+            <img src="https://picsum.photos/400/600?random=1" alt="Urban Clothing 1">
+            <img src="https://picsum.photos/400/600?random=2" alt="Urban Clothing 2">
+            <img src="https://picsum.photos/400/600?random=3" alt="Urban Clothing 3">
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop">
+        <h2>Shop Our Collection</h2>
+        <div class="shop-categories">
+            <div class="category">
+                <h3>Men</h3>
+                <div class="product-grid" id="men-products">
+                    <!-- Products loaded by JS -->
+                </div>
+            </div>
+            <div class="category">
+                <h3>Women</h3>
+                <div class="product-grid" id="women-products">
+                    <!-- Products loaded by JS -->
+                </div>
+            </div>
+            <div class="category">
+                <h3>Streetwear</h3>
+                <div class="product-grid" id="streetwear-products">
+                    <!-- Products loaded by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About UrbanWear</h2>
+        <p>UrbanWear is a premium clothing brand dedicated to urban fashion. We blend style, comfort, and quality to help you express your unique identity in the city.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <p>Total: $<span id="cart-total">0</span></p>
+            <button id="checkout-btn">Checkout (Demo)</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
